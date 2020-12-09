@@ -13,6 +13,6 @@ Lo mejor de todo: no requiere licencia para fines no comerciales.
 4. Esperá a que se cargue.
 5. Dale en iniciar, elejí el ritmo que aparece y listo. Ya te sabes un ritmo musical.
 # Aclaración
-Katum es un programa gratuito, pero no puede ser usado para fines comerciales. Solo para fines educativos (Tanto en escuelas privadas como públicas) y personales.
+Katum es un programa gratuito, pero no puede ser usado para fines comerciales. Solo para fines educativos (Tanto en escuelas privadas como públicas) y personales. Podés obtener una licencia, si deseas utiliarlo para fines de lucro.
 Para más información, véase el apartado de licencias.
 
