@@ -7,7 +7,7 @@ Son unas licencias que permiten compartir contenido con derechos de autor bajo c
 Esto es debido a que los proyectos, publicado allá, tienen una licencia CC-BY-SA.
 Para que el programa se proteja de los fines comerciales, se decidió no publicarlo allá.
 ## ¿Usar el programa en las escuelas privadas, cuenta como fines comerciales?
-¡Absolutamente! Usted, como director puede usar Katum en su escuela, siempre y cuando no lo venda a nadie.
+¡Absolutamente no! Usted, como director puede usar Katum en su escuela, siempre y cuando no lo venda a nadie.
 ## ¿Puedo usar Katum en mi empresa?
 Si usted adquiere una licencia, podrá utilizarlo para su empresa/proyecto.
 El precio varía si es para darlo a conocer a sus empleados, o si va a usar los sonidos en un programa de televisión.
