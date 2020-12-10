@@ -15,4 +15,4 @@ Para conocer más, contactar aquí: alejoo.fernandez.2003@gmail.com.
 ## ¿Qué significa "Share Alike"?
 Significa que podés modificar el programa, siempre y cuando lo mantengas bajo la misma licencia.
 ## ¡Hay muy pocos ritmos! ¿Cómo le añado más?
-Descargá el código fuente y añadí más ritmos. ¡No te olvides de ponerlo bajo la misma licencia,y subirlo a Github!
+Descargá el código fuente y añadí más ritmos. ¡No te olvides de ponerlo bajo la misma licencia, y subirlo a Github!
